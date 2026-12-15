@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>警察队长的马眼_马眼形警队徽章设计_警务标识工艺与佩戴规范</title>
+<meta name="description" content="警察队长的马眼，讲解马眼形警队徽章的造型来源、金属工艺、佩戴位置与日常保养规范，附材质对照与常见问题解答。">
+<meta name="keywords" content="警察队长的马眼,马眼形警队徽章,警务标识,警队徽章工艺,徽章佩戴规范">
+<meta property="og:title" content="警察队长的马眼｜马眼形警队徽章设计与工艺">
+<meta property="og:description" content="从造型语义到工艺细节，系统了解警察队长的马眼徽章的设计、制作与佩戴。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/police-captain-horse-eye">
+<style>
+:root{
+  --main:#1f4d7a;
+  --main-dark:#153a5e;
+  --accent:#c98a2e;
+  --accent-soft:#f0d9ad;
+  --ink:#1c232b;
+  --ink-soft:#4a5768;
+  --line:#d8e0e8;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,58,94,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--main-dark)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--main)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--main-dark);letter-spacing:.02em}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--main),#2f6ea6);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+  box-shadow:0 3px 10px rgba(31,77,122,.35);
+}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.92rem;font-weight:600;transition:.2s;
+}
+nav a:hover,nav a:focus-visible{background:#eaf1f8;color:var(--main-dark);text-decoration:none}
+nav a.active{background:var(--main);color:#fff}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent-soft)}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#153a5e 0%,#1f4d7a 48%,#2f6ea6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(201,138,46,.30),transparent 58%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2rem;align-items:center;padding:4rem 0 4.4rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);margin-bottom:.5em;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.13rem);color:#dbe8f5;max-width:44ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags span{
+  border:1px solid rgba(255,255,255,.38);border-radius:999px;
+  padding:.28rem .85rem;font-size:.84rem;color:#e6f0fa;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:10px;font-weight:700;
+  font-size:.95rem;border:0;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#20160a}
+.btn-primary:hover,.btn-primary:focus-visible{background:#dd9c3d;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:.8rem;backdrop-filter:blur(4px);
+}
+.hero-figure img{border-radius:9px}
+.hero-figure figcaption{font-size:.82rem;color:#cfe0f0;padding:.6rem .3rem .1rem}
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin:-2.2rem auto 0;position:relative;z-index:5;
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.3rem 1rem;
+}
+.stat{text-align:center;padding:.3rem .4rem;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:1.5rem;color:var(--main);letter-spacing:.02em}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+/* sections */
+section.block{padding:3.4rem 0}
+section.block.alt{background:#eef4f9}
+.sec-head{max-width:66ch;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-soft)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.35rem;transition:.25s;position:relative;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cfe4;
+}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+.card .badge{
+  display:inline-block;font-size:.75rem;font-weight:700;color:#8a5c10;
+  background:var(--accent-soft);border-radius:999px;padding:.13rem .65rem;margin-bottom:.6rem;
+}
+.card figure{margin:0 0 .9rem;border-radius:10px;overflow:hidden;background:#e6eef6}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.on{background:var(--main);color:#fff;border-color:var(--main)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.32rem .8rem;font-size:.82rem;color:var(--ink-soft);transition:.2s;font-family:inherit;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:#8a5c10}
+.like-btn.liked{background:#fdf1dc;border-color:var(--accent);color:#8a5c10;font-weight:700}
+.fav-btn.saved{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}
+/* filter bar */
+.filterbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.filterbar input[type=search]{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;font-family:inherit;background:#fff;
+}
+.filterbar input[type=search]:focus{outline:2px solid var(--main);outline-offset:1px}
+.no-result{display:none;color:#a1352c;font-weight:700;padding:.8rem;background:#fdeceb;border-radius:10px}
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#e9f1f8;color:var(--main-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f6fafd}
+tbody tr:last-child td{border-bottom:0}
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid #c4d6e6;position:relative}
+.timeline li{padding:0 0 1.6rem 1.5rem;position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-9px;top:.45rem;width:14px;height:14px;
+  border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px #c4d6e6;
+}
+.timeline time{display:block;font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.03em}
+.timeline h3{margin:.2rem 0 .35rem}
+.timeline p{color:var(--ink-soft);font-size:.95rem;margin:0}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--main-dark);padding:1rem 1.1rem;
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent-soft);outline-offset:-3px}
+.faq-q i{font-style:normal;color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:520px;padding:0 1.1rem 1rem}
+.faq-a p{color:var(--ink-soft);font-size:.95rem;margin:0}
+/* quote / two-column */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#e6eef6}
+.note{
+  border-left:4px solid var(--accent);background:#fff8ec;border-radius:0 10px 10px 0;
+  padding:1rem 1.2rem;color:#6b4a12;font-size:.94rem;margin:1.2rem 0;
+}
+/* footer */
+footer.site{background:#12314e;color:#c3d4e4;padding:2.8rem 0 1.4rem;font-size:.9rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#a9c6e0}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.4rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8fadc8;
+}
+/* toast & modal & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#12314e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 8px 24px rgba(18,49,78,.35);z-index:120;
+  opacity:0;transition:.3s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,49,78,.55);display:none;
+  align-items:center;justify-content:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 20px 48px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-bottom:.7rem}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;border:0;background:none;font-size:1.5rem;
+  cursor:pointer;color:var(--ink-soft);line-height:1;padding:.3rem;
+}
+.modal-close:focus-visible{outline:2px solid var(--main)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:100;border:0;cursor:pointer;
+  width:2.8rem;height:2.8rem;border-radius:50%;background:var(--main);color:#fff;
+  font-size:1.15rem;box-shadow:0 6px 18px rgba(31,77,122,.4);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--main-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.5rem}
+  .stat:nth-child(2){border-right:0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{display:none;width:100%}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:.5rem 0 .8rem}
+  nav a{padding:.65rem .8rem;font-size:.98rem}
+  .nav-wrap{flex-wrap:wrap}
+  .grid-2,.grid-3,.split{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:0}
+  .stat b{font-size:1.25rem}
+  section.block{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  body{font-size:.98rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"警察队长的马眼",
+      "url":"https://example.com/police-captain-horse-eye",
+      "description":"围绕警察队长的马眼徽章，介绍造型来源、金属工艺、佩戴规范与采购保养建议。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"警察队长的马眼",
+      "url":"https://example.com/",
+      "slogan":"一枚徽章，一种标识语言",
+      "contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"service@example.com"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"警察队长的马眼徽章适合日常佩戴吗？","acceptedAnswer":{"@type":"Answer","text":"建议在日常值班、仪式和公开活动等场景佩戴，户外强光或水域作业时应先取下，避免镜面划伤和镀层氧化。"}},
+        {"@type":"Question","name":"马眼形徽章的尺寸如何选择？","acceptedAnswer":{"@type":"Answer","text":"通常以 28 毫米、32 毫米、36 毫米三档为主，制服胸前佩戴推荐 32 毫米，帽徽与领花配套多选 28 毫米。"}},
+        {"@type":"Question","name":"镀金与烤漆工艺哪一种更耐看？","acceptedAnswer":{"@type":"Answer","text":"镀金层在室内仪式场景质感更强，烤漆填色在户外高频佩戴时更耐磨，两者可结合使用。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <div class="logo"><span class="mark" aria-hidden="true">警</span>警察队长的马眼</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">造型由来</a></li>
+        <li><a href="#craft">工艺解析</a></li>
+        <li><a href="#wear">佩戴规范</a></li>
+        <li><a href="#compare">材质对照</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">警察队长的<em>马眼</em>：一枚徽章里的标识语言</h1>
+        <p class="lead">马眼形警队徽章以细长的梭形轮廓、中央的瞳点与环绕的金属包边，构成辨识度极高的视觉符号。本文从造型来源、金属工艺、佩戴位置到日常保养，完整梳理警察队长的马眼徽章的制作与应用要点。</p>
+        <div class="hero-tags">
+          <span>马眼形轮廓</span>
+          <span>金属压铸</span>
+          <span>珐琅填色</span>
+          <span>佩戴规范</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#craft" class="btn btn-primary">了解制作工艺</a>
+          <a href="#faq" class="btn btn-ghost">查看常见问题</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/horseeye-badge/760/500" alt="警察队长的马眼形金属徽章特写，梭形轮廓与中央瞳点清晰可见" width="760" height="500">
+        <figcaption>马眼形徽章：梭形外轮廓配合中央瞳点，形成远距离可识别的标识特征。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" role="list" aria-label="关键数据">
+      <div class="stat" role="listitem"><b>28–36<small>mm</small></b><span>主流徽章尺寸区间</span></div>
+      <div class="stat" role="listitem"><b>0.15<small>mm</small></b><span>镜面镀层参考厚度</span></div>
+      <div class="stat" role="listitem"><b>3 道</b><span>质检流程关卡</span></div>
+      <div class="stat" role="listitem"><b>8 年</b><span>常规佩戴使用寿命参考</span></div>
+    </div>
+  </div>
+
+  <section class="block" id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="introTitle">警察队长的马眼：造型从何而来</h2>
+        <p>马眼形在传统器物中并不陌生，它介于椭圆与梭形之间，两端收窄、中段隆起，天生具有方向感与凝视感。将其用于警察队长的马眼徽章，既保留了徽章的稳妥轮廓，又通过中央瞳点强化了“关注”与“守护”的语义。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>梭形外轮廓的稳定性</h3>
+          <p>两端尖、中间宽的梭形结构，在冲压成型时受力均匀，边缘不易塌陷；同时它在制服胸前的小面积空间里，比正圆更显修长，视觉重心更集中。</p>
+        </article>
+        <article class="card">
+          <h3>中央瞳点的识别作用</h3>
+          <p>瞳点是马眼造型的核心，通常以凹陷或凸起的圆形金属点呈现。三点米以外的距离，观者仍可凭这一深色圆点迅速确认徽章形制，这是执法标识远距离可读性的关键。</p>
+        </article>
+        <article class="card">
+          <h3>包边与纹饰的分区</h3>
+          <p>外圈滚边、内圈细纹与马眼主体形成三层分区。包边负责耐磨与收口，细纹负责层次，主体承担色彩填充，三者配合才能让警察队长的马眼在不同光线下保持清晰边缘。</p>
+        </article>
+      </div>
+      <div class="note">造型提示：马眼长短轴比例通常控制在 1.8:1 至 2.2:1。比例过窄显得尖锐，过宽则失去梭形特征，与原设形制产生偏差。</div>
+    </div>
+  </section>
+
+  <section class="block alt" id="craft" aria-labelledby="craftTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="craftTitle">工艺解析：从压铸毛坯到成品徽章</h2>
+        <p>一枚合格的警察队长的马眼徽章，需要经过开模、压铸、修边、抛光、电镀、填漆、烘烤与终检等环节。每个环节的细微差别，都会体现在成品的边缘锐度与色面平整度上。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://picsum.photos/seed/horseeye-craft/720/480" alt="马眼形徽章电镀与填漆工序中的金属坯件，表面反射均匀" width="720" height="480">
+          <figcaption>电镀完成后进入填漆工序，色面需与金属坑位齐平。</figcaption>
+        </figure>
+        <div>
+          <ol class="timeline">
+            <li>
+              <time>工序 01</time>
+              <h3>开模与打样</h3>
+              <p>依据马眼轮廓建立三维模型，先出铜模打样，核对瞳点直径与包边宽度后，再转入钢模批量生产。</p>
+            </li>
+            <li>
+              <time>工序 02</time>
+              <h3>压铸与修边</h3>
+              <p>合金坯料在模具内成型，冷却后手工修去飞边与毛刺。马眼两端尖角处最易残留毛边，需逐件检查。</p>
+            </li>
+            <li>
+              <time>工序 03</time>
+              <h3>抛光与电镀</h3>
+              <p>抛光去除表面细纹，随后进行镀镍打底与镀金或镀银。镀层厚度一般控制在 0.15 毫米左右，兼顾光泽与成本。</p>
+            </li>
+            <li>
+              <time>工序 04</time>
+              <h3>填漆与烘烤</h3>
+              <p>色漆逐层次填入金属坑位，低温烘烤固化。超过一次填漆可提升饱满度，但要防止溢出污染包边。</p>
+            </li>
+            <li>
+              <time>工序 05</time>
+              <h3>终检与包装</h3>
+              <p>终检关注瞳点是否居中、色面是否平整、背面别针是否牢固，合格品逐枚独立包装出货。</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="wear" aria-labelledby="wearTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="wearTitle">佩戴规范：位置、角度与保养</h2>
+        <p>徽章的价值不仅在于做工，也在于佩戴方式。警察队长的马眼徽章在制服上的位置、倾角与搭配，直接影响整体观感与标识可读性。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="badge">位置</span>
+          <h3>胸前与帽徽的对应关系</h3>
+          <p>胸前佩戴通常位于左胸袋上方，与肩章保持视觉对齐；帽徽处如需配套，应选择同一批次、同一色调的马眼形徽章，避免金属色差。队长的马眼徽章多位于领花位置，作为队内识别的一种方式。</p>
+        </article>
+        <article class="card">
+          <span class="badge">角度</span>
+          <h3>长轴力求水平或略倾斜</h3>
+          <p>马眼为梭形，一旦歪斜，远端会显得尖锐而不稳。日常佩戴建议长轴水平，仪式场合可依制服款式调整三到五度，使瞳点正对前方。</p>
+        </article>
+        <article class="card">
+          <span class="badge">保养</span>
+          <h3>清洁与存放要点</h3>
+          <p>汗液与雨水是镀层氧化的主要来源。每次佩戴后以柔软干布轻拭，避免使用含氯清洁剂；存放时各自装袋，别针扣好，防止金属件互相刮擦。</p>
+        </article>
+        <article class="card">
+          <span class="badge">禁忌</span>
+          <h3>不适合佩戴的场景</h3>
+          <p>高温焊接、水域救援、粉尘密集的车间作业，都会加剧镀层损耗。此类场景建议取下徽章，改用织标杆等可替代标识，作业结束再恢复佩戴。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="compare" aria-labelledby="compareTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="compareTitle">材质与工艺对照表</h2>
+        <p>不同材质与工艺的组合，会带来手感、光泽与耐用度的差异。以下对照可供选型时参考，实际以样品确认为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">警察队长的马眼徽章材质工艺对照</caption>
+          <thead>
+            <tr>
+              <th scope="col">组合方案</th>
+              <th scope="col">表面质感</th>
+              <th scope="col">耐磨表现</th>
+              <th scope="col">适用场景</th>
+              <th scope="col">保养难度</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>锌合金 + 镀金</td>
+              <td>镜面高光，层次分明</td>
+              <td>中等，怕硬物刮擦</td>
+              <td>仪式、检阅、公开活动</td>
+              <td>较低</td>
+            </tr>
+            <tr>
+              <td>锌合金 + 烤漆填色</td>
+              <td>哑光饱满，色彩稳定</td>
+              <td>较强，适合高频佩戴</td>
+              <td>日常执勤、外勤巡逻</td>
+              <td>较低</td>
+            </tr>
+            <tr>
+              <td>铜质 + 珐琅</td>
+              <td>温润厚重，细节锐利</td>
+              <td>强，但需防磕碰掉瓷</td>
+              <td>纪念款、赠礼套装</td>
+              <td>较高</td>
+            </tr>
+            <tr>
+              <td>不锈钢 + 激光雕刻</td>
+              <td>冷灰均匀，线条细密</td>
+              <td>很强，耐腐蚀</td>
+              <td>训练、户外、恶劣环境</td>
+              <td>很低</td>
+            </tr>
+            <tr>
+              <td>镀银 + 局部氧化</td>
+              <td>对比强烈，旧感明显</td>
+              <td>中等，易氧化发暗</td>
+              <td>纪念版、收藏陈列</td>
+              <td>中等</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">提示：若同一队内需要长期统一佩戴，建议固定一种工艺方案并留存标准样品，避免不同批次之间出现明显色差。</div>
+    </div>
+  </section>
+
+  <section class="block" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="newsTitle">标识动态与精选内容</h2>
+        <p>围绕警察队长的马眼徽章，整理了一批与工艺、佩戴、维护相关的短文。可按标签筛选，也可用关键词检索，快速定位需要的内容。</p>
+      </div>
+
+      <div class="filterbar" role="search" aria-label="内容筛选">
+        <input id="searchInput" type="search" placeholder="输入关键词筛选，例如：镀金、保养、帽徽" aria-describedby="filterHint">
+        <button class="chip on" data-tag="全部" type="button">全部</button>
+        <button class="chip" data-tag="工艺" type="button">工艺</button>
+        <button class="chip" data-tag="佩戴" type="button">佩戴</button>
+        <button class="chip" data-tag="保养" type="button">保养</button>
+        <button class="chip" data-tag="资讯" type="button">资讯</button>
+      </div>
+      <p id="filterHint" style="font-size:.86rem;color:#4a5768;margin-top:-.6rem">共 <span id="resultCount">6</span> 条内容</p>
+      <p class="no-result" id="noResult">没有找到匹配的内容，请更换关键词或标签再试。</p>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card item" data-tags="工艺 资讯">
+          <figure><img src="https://picsum.photos/seed/horseeye-a/600/380" alt="马眼形徽章的金色包边与中央瞳点，表面光洁" width="600" height="380"></figure>
+          <span class="badge">工艺</span>
+          <h3>瞳点居中的三种校准方法</h3>
+          <p>瞳点偏移半毫米，马眼的凝视感就会失衡。介绍模具基准线校准、样板比对与投影测量三种方法，帮助控制批量一致性。</p>
+          <div class="card-actions">
+            <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">18</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tags="佩戴 资讯">
+          <figure><img src="https://picsum.photos/seed/horseeye-b/600/380" alt="制服胸前佩戴的马眼形徽章，角度水平对齐" width="600" height="380"></figure>
+          <span class="badge">佩戴</span>
+          <h3>胸前佩戴的水平基准怎么找</h3>
+          <p>以肩线与胸袋上沿作为双重参照，可有效避免徽章歪斜。文中给出三步对准法，适合新入职人员快速上手。</p>
+          <div class="card-actions">
+            <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">12</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tags="保养 工艺">
+          <figure><img src="https://picsum.photos/seed/horseeye-c/600/380" alt="柔软干布擦拭徽章镀层的保养场景" width="600" height="380"></figure>
+          <span class="badge">保养</span>
+          <h3>镀层发雾之后还能恢复吗</h3>
+          <p>镀层早期发雾多为表面污膜，可用中性清洁液配合软布处理；若已出现点状氧化，则需专业抛光，不宜自行打磨。</p>
+          <div class="card-actions">
+            <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">26</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tags="资讯 佩戴">
+          <figure><img src="https://picsum.photos/seed/horseeye-d/600/380" alt="队内制服标识陈列，多枚马眼形徽章整齐排列" width="600" height="380"></figure>
+          <span class="badge">资讯</span>
+          <h3>冬季制服搭配的标识细节</h3>
+          <p>厚外套面料会影响别针的贴合度，建议加装防转卡片；同时注意徽章与拉链的间距，避免金属件互相碰撞。</p>
+          <div class="card-actions">
+            <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">9</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tags="工艺">
+          <figure><img src="https://picsum.photos/seed/horseeye-e/600/380" alt="填漆工序中色漆与金属坑位齐平的细节" width="600" height="380"></figure>
+          <span class="badge">工艺</span>
+          <h3>填漆溢色的预防经验</h3>
+          <p>控制漆量与烘烤温度是关键。漆面过厚会在固化时收缩凹陷，过薄则易露底。经验做法是分两次薄填，中间短暂静置。</p>
+          <div class="card-actions">
+            <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">14</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card item" data-tags="保养 资讯">
+          <figure><img src="https://picsum.photos/seed/horseeye-f/600/380" alt="独立袋装存放的徽章，避免金属件相互刮擦" width="600" height="380"></figure>
+          <span class="badge">保养</span>
+          <h3>长期存放的三个小习惯</h3>
+          <p>单独装袋、扣好别针、置于干燥环境，是最有效的三条存放原则。雨季可在收纳盒内放置一小包干燥剂。</p>
+          <div class="card-actions">
+            <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">21</span></button>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="card-actions" style="margin-top:1.6rem">
+        <button class="chip" id="copyLink" type="button">复制本页链接</button>
+        <button class="chip" id="shareTip" type="button">分享给同伴</button>
+        <button class="chip" id="openModal" type="button">查看作者说明</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>以下问题来自日常咨询中频率较高的部分，涵盖尺寸选择、工艺取舍与佩戴维护。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">警察队长的马眼徽章适合日常佩戴吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>适合。日常值班、仪式与公开活动均可佩戴；户外强光、水域作业或接触粉尘时建议取下，以减少镜面划伤与镀层氧化。队长级徽章因尺寸略大，负重感更明显，长时间佩戴时应注意别针受力方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">马眼形徽章的尺寸应该怎么选？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>常见规格为 28 毫米、32 毫米与 36 毫米。28 毫米适合帽徽与领花配套，32 毫米是胸前佩戴的通用选择，36 毫米多用于仪式礼服或纪念款。选择时应结合制服面料厚度，过薄的布料不适合承受过重的徽章。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">镀金与烤漆工艺哪一种更耐看？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>两者气质不同。镀金表面在室内光线下层次更丰富，适合仪式场景；烤漆填色在户外高频佩戴时更耐磨、色彩更稳定。若需要在同一队内长期统一佩戴，可考虑镀金包边搭配烤漆填色的组合方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">徽章背面别针松动了怎么办？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>轻微松动可用尖嘴钳调整别针弹片角度，恢复夹紧力；若焊点开裂或底座变薄，则不宜继续使用，应更换新件。自行焊接容易损伤镀层，建议交由制作方处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">批量采购时如何控制批次色差？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>建议先确认标准样品并留存封样，约定色号与镀层类型；生产时分批抽检，在自然光与室内光两种条件下比对。色差控制的关键在于电镀时间与填漆配比，需在合同中写明允差范围。</p></div>
+        </div>
+      </div>
+      <div class="note">如仍有疑问，可通过页脚联系方式与我们沟通，我们会结合具体场景给出建议。</div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>警察队长的马眼</h3>
+        <p>专注马眼形警队徽章的造型研究、工艺解析与佩戴规范，为标识制作与团队管理提供可参考的经验积累。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">造型由来</a></li>
+          <li><a href="#craft">工艺解析</a></li>
+          <li><a href="#wear">佩戴规范</a></li>
+          <li><a href="#compare">材质对照</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#news">标识动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#craft">压铸与电镀</a></li>
+          <li><a href="#wear">日常保养</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>邮箱：service@example.com<br>时间：工作日 9:00–18:00</p>
+        <p>页面更新：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 警察队长的马眼 · 标识工艺与佩戴研究</span>
+      <span>本页内容用于说明马眼形警队徽章的工艺与规范</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">作者与内容说明</h3>
+    <p>本页内容由标识工艺研究小组整理，长期关注马眼形警队徽章的造型比例、金属压铸与佩戴规范。文中数据来自日常打样记录与使用反馈，可作为选型与维护的参考。</p>
+    <p>如需就具体尺寸、工艺方案或批量采购细节进一步沟通，可通过页脚邮箱联系。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 高亮当前锚点 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function setActive(){
+    var pos=window.scrollY+120,idx=0;
+    sections.forEach(function(s,i){ if(s&&s.offsetTop<=pos) idx=i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active',i===idx); });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var input=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.filterbar .chip[data-tag]'));
+  var items=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .item'));
+  var noResult=document.getElementById('noResult');
+  var countEl=document.getElementById('resultCount');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(it){
+      var tags=it.getAttribute('data-tags')||'';
+      var text=it.textContent.toLowerCase();
+      var tagOk=(currentTag==='全部')||tags.indexOf(currentTag)>-1;
+      var kwOk=(kw==='')||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      it.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    countEl.textContent=visible;
+    noResult.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      var on=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      num.textContent=on?n+1:n-1;
+      showToast(on?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){fallbackCopy(url);});
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+    catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click',function(){
+    showToast('可复制链接后分享给同伴，内容会随链接直达');
+  });
+
+  /* 作者弹窗 */
+  var mask=document.getElementById('modalMask');
+  var openBtn=document.getElementById('openModal');
+  var closeBtn=document.getElementById('modalClose');
+  function openModal(){mask.classList.add('show');closeBtn.focus();}
+  function closeModal(){mask.classList.remove('show');openBtn.focus();}
+  openBtn.addEventListener('click',openModal);
+  closeBtn.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&mask.classList.contains('show'))closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
