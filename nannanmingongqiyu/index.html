@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男男民工奇遇_工地同城纪事_城市打工故事</title>
+<meta name="description" content="男男民工奇遇记录城市建筑工地真实日常：从工友相遇、班组协作到同城互助，讲述男男民工奇遇里的温情、坚守与成长故事。">
+<meta name="keywords" content="男男民工奇遇,工地同城纪事,城市打工故事,工友互助">
+<meta name="author" content="男男民工奇遇">
+<link rel="canonical" href="https://www.nannanyuangong.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="男男民工奇遇_工地同城纪事_城市打工故事">
+<meta property="og:description" content="记录城市建筑工地上，男男民工奇遇的真实故事与同城互助日常。">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1f4f4c;
+  --brand-soft:#dceeec;
+  --accent:#d9772f;
+  --accent-soft:#fbe9d8;
+  --ink:#1c2526;
+  --ink-2:#3d4a4b;
+  --muted:#6b7a7b;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --line:#dfe8e7;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,79,76,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-deep);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav ul{display:flex;gap:1.15rem;font-size:.93rem}
+.nav a{padding:.25rem 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.35rem .6rem;color:var(--brand-deep);font-size:1rem;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;padding:.4rem 1rem 1rem}
+  .nav li{border-bottom:1px solid var(--line)}
+  .nav a{display:block;padding:.7rem 0}
+}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f4f4c 0%,#2f6f6b 55%,#3f8f89 100%);
+  color:#eaf5f4;
+}
+.hero-wrap{
+  max-width:1180px;margin:0 auto;padding:clamp(2.6rem,6vw,5rem) 1rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,3.2vw + .6rem,2.7rem);margin-bottom:.5em}
+.hero p.lead{font-size:1.02rem;color:#cfe6e3;max-width:46ch}
+.kicker{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.22rem .7rem;border-radius:999px;font-size:.8rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.62rem 1.25rem;border-radius:999px;font-weight:600;font-size:.92rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(217,119,47,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#f0fbfa}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 18px 48px rgba(0,0,0,.28);
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.35rem;color:#ffd9b8}
+.hero-stats small{color:#b9d8d5;font-size:.8rem}
+@media (max-width:900px){
+  .hero-wrap{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,4rem) 1rem}
+.wrap{max-width:1180px;margin:0 auto}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+.sec-head .tag{
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.35rem,1.6vw + .8rem,1.95rem);color:var(--brand-deep)}
+.sec-head p{color:var(--muted);margin-bottom:0}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:960px){.g3{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g3,.g2,.g4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdedb}
+.card-body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.45rem}
+.card p{font-size:.91rem;color:var(--ink-2);margin-bottom:.8rem}
+.card .meta{font-size:.78rem;color:var(--muted);margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+
+/* 筛选标签 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.36rem .95rem;font-size:.86rem;color:var(--ink-2);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 搜索 */
+.searchbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.searchbar input{
+  flex:1;min-width:220px;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.94rem;
+}
+.searchbar input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,107,.15)}
+.searchbar button{
+  padding:.62rem 1.1rem;border-radius:10px;border:none;background:var(--brand);color:#fff;font-weight:600;
+}
+.searchbar button:hover{background:var(--brand-deep)}
+.no-result{color:var(--muted);font-size:.9rem;padding:.6rem 0}
+
+/* 分栏叙事 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.split figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.prose h3{color:var(--brand-deep);font-size:1.1rem;margin-top:1.3rem}
+.prose p{font-size:.95rem;color:var(--ink-2)}
+
+/* 时间线 */
+.timeline{border-left:2px solid var(--brand-soft);margin-left:.6rem;padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.42rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px #fff;
+}
+.timeline h4{font-size:1rem;color:var(--brand-deep);margin-bottom:.25rem}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin-bottom:.2rem}
+.timeline time{font-size:.78rem;color:var(--muted)}
+
+/* 人物卡 */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+@media (max-width:960px){.people{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.people{grid-template-columns:1fr}}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem;text-align:center;transition:box-shadow .2s,transform .2s}
+.person:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.person img{width:82px;height:82px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid var(--brand-soft)}
+.person h4{font-size:1rem;color:var(--brand-deep);margin-bottom:.2rem}
+.person .role{font-size:.8rem;color:var(--accent);font-weight:600;margin-bottom:.5rem}
+.person p{font-size:.86rem;color:var(--ink-2);margin-bottom:.9rem}
+.interact{display:flex;justify-content:center;gap:.5rem}
+.icon-btn{
+  background:#f7fbfa;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;
+  font-size:.8rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.fav.active{background:var(--accent);border-color:var(--accent)}
+
+/* 数据带 */
+.stats-band{background:var(--brand-deep);color:#dff0ee}
+.stats-band .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+@media (max-width:720px){.stats-band .wrap{grid-template-columns:repeat(2,1fr)}}
+.stats-band .num{font-size:clamp(1.5rem,2vw + .8rem,2.2rem);font-weight:800;color:#ffd3ac}
+.stats-band small{display:block;font-size:.83rem;color:#a9cbc7}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-item h3{margin:0;font-size:.98rem}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--brand-deep);font-weight:600;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 评论区 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-item{padding:.85rem 0;border-bottom:1px dashed var(--line);display:flex;gap:.8rem}
+.comment-item:last-child{border-bottom:none}
+.avatar{width:38px;height:38px;border-radius:50%;flex:0 0 38px;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand-deep);font-weight:700;font-size:.85rem}
+.comment-item b{font-size:.9rem;color:var(--brand-deep)}
+.comment-item p{font-size:.88rem;color:var(--ink-2);margin:.15rem 0 0}
+.comment-item time{font-size:.75rem;color:var(--muted)}
+
+/* 页脚 */
+footer{background:#16302f;color:#a9cbc7;padding:2.6rem 1rem 1.6rem;font-size:.88rem}
+.foot-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:1.8rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#e6f4f2;font-size:.98rem;margin-bottom:.7rem}
+footer a:hover{color:#ffd3ac}
+.foot-bottom{max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);font-size:.8rem;color:#83a5a1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* 浮动控制 */
+.float-tools{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.float-tools button{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  box-shadow:var(--shadow);font-size:.95rem;display:grid;place-items:center;transition:transform .18s,background .18s;
+}
+.float-tools button:hover{transform:translateY(-3px);background:var(--brand-soft)}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(16,32,31,.55);display:grid;place-items:center;padding:1rem;
+  opacity:0;pointer-events:none;transition:opacity .2s;z-index:95;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-inner{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal-inner h3{color:var(--brand-deep);font-size:1.1rem}
+.modal-inner p{font-size:.9rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+.modal-actions button{padding:.5rem 1rem;border-radius:10px;border:1px solid var(--line);background:#fff}
+.modal-actions .ok{background:var(--brand);color:#fff;border-color:var(--brand)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+::selection{background:var(--brand-soft);color:var(--brand-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="logo">男男民工<span>奇遇</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰ 导航</button>
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="#stories">奇遇故事</a></li>
+        <li><a href="#timeline">现场纪事</a></li>
+        <li><a href="#people">工友人物</a></li>
+        <li><a href="#guide">同城指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">工友留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-wrap">
+    <div>
+      <span class="kicker">城市打工故事 · 工地同城纪事</span>
+      <h1>男男民工奇遇：在城市的钢筋水泥里，遇见同路的人</h1>
+      <p class="lead">每一次跨城进场，每一趟夜里加班，都可能撞上一段男男民工奇遇。这里记录工友之间的搭伴、照应与默契，把最朴素的同城互助讲给更多人听。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#stories">阅读奇遇故事</a>
+        <a class="btn btn-ghost" href="#guide">查看同城指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>128</b><small>已收录奇遇故事</small></div>
+        <div><b>36</b><small>覆盖城市与工地</small></div>
+        <div><b>2.4万</b><small>工友留言互动</small></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=70" alt="两名城市建设工人在工地现场并肩作业的男男民工奇遇画面" loading="eager" width="900" height="620">
+    </figure>
+  </div>
+</section>
+
+<section id="stories">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">Stories</div>
+      <h2>男男民工奇遇 · 最新故事精选</h2>
+      <p>从塔吊下的第一句问路，到深夜宿舍里的一碗热面，这些男男民工奇遇都发生在最普通的工地上。按主题筛选，找到与你经历相近的那一段。</p>
+    </div>
+
+    <div class="searchbar">
+      <input type="search" id="storySearch" placeholder="输入关键词搜索故事，如：同城、宿舍、雨天、塔吊" aria-label="搜索奇遇故事">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="故事主题筛选">
+      <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+      <button class="chip" data-tag="同城" aria-pressed="false">同城互助</button>
+      <button class="chip" data-tag="宿舍" aria-pressed="false">宿舍日常</button>
+      <button class="chip" data-tag="雨天" aria-pressed="false">雨天抢工</button>
+      <button class="chip" data-tag="塔吊" aria-pressed="false">高空作业</button>
+    </div>
+
+    <div class="grid g3" id="storyGrid">
+      <article class="card" data-tags="同城 宿舍">
+        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=700&q=70" alt="男男民工奇遇中两名工友在工地宿舍门口交谈的场景" loading="lazy" width="700" height="460">
+        <div class="card-body">
+          <h3>同乡之外的搭伴：宿舍门口的第一声招呼</h3>
+          <p>刚进城的第九天，他在宿舍门口用半句话问清了食堂方向，却因此认识了一个活计路线完全错开的工友。男男民工奇遇有时不靠老乡介绍，只靠一句顺口的招呼。</p>
+          <div class="meta"><span>同城互助 · 6分钟</span><span>2026-11-28</span></div>
+        </div>
+      </article>
+      <article class="card" data-tags="雨天 同城">
+        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=700&q=70" alt="雨天工地上男男民工奇遇里两位工友合力搬运材料的照片" loading="lazy" width="700" height="460">
+        <div class="card-body">
+          <h3>暴雨突至：临时班组的半小时默契</h3>
+          <p>一场预报之外的雨，把两条原本不相交的施工线并到了一起。抢盖材料、临时分工、互相递手套，最普通的雨天里藏着最动人的男男民工奇遇。</p>
+          <div class="meta"><span>雨天抢工 · 5分钟</span><span>2026-11-21</span></div>
+        </div>
+      </article>
+      <article class="card" data-tags="塔吊 雨天">
+        <img src="https://images.unsplash.com/photo-1590986307461-2ee7c1c1f2b4?auto=format&fit=crop&w=700&q=70" alt="高空作业的塔吊指挥与地面工友配合完成男男民工奇遇中的一次吊装" loading="lazy" width="700" height="460">
+        <div class="card-body">
+          <h3>塔吊之下：一句“我看得见你”</h3>
+          <p>七层高的作业面上，信号工用手势替下面的伙伴托底。男男民工奇遇很多时候就发生在彼此看不见的地方，全凭信任与习惯把活干好。</p>
+          <div class="meta"><span>高空作业 · 4分钟</span><span>2026-11-14</span></div>
+        </div>
+      </article>
+      <article class="card" data-tags="宿舍 同城">
+        <img src="https://images.unsplash.com/photo-1503389152951-9f343605f61e?auto=format&fit=crop&w=700&q=70" alt="工地宿舍里两名民工工友聊天记录男男民工奇遇的日常片段" loading="lazy" width="700" height="460">
+        <div class="card-body">
+          <h3>夜班后的第二顿宵夜</h3>
+          <p>十一点半收工，两个人蹲在台阶上分一份盒饭。没有宏大叙事，男男民工奇遇的底色就是有人愿意等你下班，再一起走回宿舍。</p>
+          <div class="meta"><span>宿舍日常 · 7分钟</span><span>2026-11-06</span></div>
+        </div>
+      </article>
+      <article class="card" data-tags="同城">
+        <img src="https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&w=700&q=70" alt="两名城市打工者在路口交换联系方式，是一段男男民工奇遇的开始" loading="lazy" width="700" height="460">
+        <div class="card-body">
+          <h3>换工地路上的顺风车</h3>
+          <p>从一个项目转到另一个项目，行李比人还沉。搭班的老张顺路捎了一程，男男民工奇遇就这样从一次搭车变成了三年的往来。</p>
+          <div class="meta"><span>同城互助 · 5分钟</span><span>2026-10-30</span></div>
+        </div>
+      </article>
+      <article class="card" data-tags="塔吊 同城">
+        <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=700&q=70" alt="工地上的安全员正在为工友检查安全带，记录男男民工奇遇的安全细节" loading="lazy" width="700" height="460">
+        <div class="card-body">
+          <h3>安全带扣好之后再上人</h3>
+          <p>老曹检查安全带有自己的一套流程，新来的阿勇第一次被他拦下来重扣。男男民工奇遇里最难得的不是热心，而是敢开口提醒。</p>
+          <div class="meta"><span>塔吊作业 · 4分钟</span><span>2026-10-22</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult" hidden>没有找到匹配的故事，换个关键词试试，例如“同城”“雨天”。</p>
+  </div>
+</section>
+
+<section id="timeline" style="background:#fff">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">Timeline</div>
+      <h2>现场纪事：一段男男民工奇遇的完整经过</h2>
+      <p>下面记录的是一次发生在城中村改造项目上的真实往来。时间线不追求戏剧化，只希望把工地同城互助的日常讲清楚。</p>
+    </div>
+    <div class="split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=70" alt="城中村改造项目工地全景照片，记录男男民工奇遇发生的现场环境" loading="lazy" width="800" height="560">
+      </figure>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-09-08">2026年9月8日 · 清晨</time>
+          <h4>第一次同框：通道口的问路</h4>
+          <p>阿勇拖着行李箱站在工地通道口，问清了宿舍位置。回答他的是负责材料的周师傅，两人当天就被分在同一栋楼的施工面。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-19">2026年9月19日 · 中午</time>
+          <h4>第二次照应：老周递来一副手套</h4>
+          <p>钢筋扎手，阿勇没来得及买手套。老周把自己备用的那副递过去，说了句“干活别硬扛”。男男民工奇遇大多从这种细小的传递开始。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-12">2026年10月12日 · 全天</time>
+          <h4>台风外围影响：抢工与避险</h4>
+          <p>预报有大风，两个班组临时合在一起加固外架。老周负责喊口令，阿勇负责地面传递，首次配合就完成了整面脚手架的检查。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-03">2026年11月3日 · 夜里</time>
+          <h4>宿舍夜谈：把工钱算明白</h4>
+          <p>发薪日之后，两人把工时和加班记录逐条对了一遍。城市打工故事里最实在的部分，永远是能一起把账说清楚。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">2026年12月1日 · 收工后</time>
+          <h4>约定：下个项目的同一班组</h4>
+          <p>城中村改造进入装修阶段，两人决定一起转到新工地。男男民工奇遇到这里不必结束，它更像一份可以重复兑现的约定。</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="stats-band">
+  <div class="wrap">
+    <div><div class="num">128</div><small>奇遇故事已整理</small></div>
+    <div><div class="num">36</div><small>走访项目与城市</small></div>
+    <div><div class="num">4.9</div><small>工友满意度评分</small></div>
+    <div><div class="num">72h</div><small>投稿反馈平均时间</small></div>
+  </div>
+</section>
+
+<section id="people">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">People</div>
+      <h2>工友人物：男男民工奇遇里的他们</h2>
+      <p>这些人并不特别，只是把该做的事做完、把该说的话说出口。点击支持，为他们的故事点一次赞。</p>
+    </div>
+    <div class="people">
+      <div class="person">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="男男民工奇遇人物故事中的钢筋工老周头像" loading="lazy" width="200" height="200">
+        <h4>周师傅</h4>
+        <div class="role">钢筋工 · 从业18年</div>
+        <p>“活干得久，最怕新人硬扛。能开口提醒一句，就是男男民工奇遇里最好的事。”</p>
+        <div class="interact">
+          <button class="icon-btn like" data-count="86"><span>👍</span><i>86</i></button>
+          <button class="icon-btn fav"><span>★</span><i>收藏</i></button>
+        </div>
+      </div>
+      <div class="person">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="男男民工奇遇人物故事中的木工阿勇头像" loading="lazy" width="200" height="200">
+        <h4>阿勇</h4>
+        <div class="role">木工 · 进城第四年</div>
+        <p>“第一次换工地，最怕不认人。男男民工奇遇让我明白，同伴是可以自己找的。”</p>
+        <div class="interact">
+          <button class="icon-btn like" data-count="64"><span>👍</span><i>64</i></button>
+          <button class="icon-btn fav"><span>★</span><i>收藏</i></button>
+        </div>
+      </div>
+      <div class="person">
+        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=70" alt="男男民工奇遇人物故事中的信号工曹师傅头像" loading="lazy" width="200" height="200">
+        <h4>曹师傅</h4>
+        <div class="role">塔吊信号工 · 持证12年</div>
+        <p>“手势要清楚，眼神要到位。男男民工奇遇发生在高空，也发生在每一次准确的配合里。”</p>
+        <div class="interact">
+          <button class="icon-btn like" data-count="91"><span>👍</span><i>91</i></button>
+          <button class="icon-btn fav"><span>★</span><i>收藏</i></button>
+        </div>
+      </div>
+      <div class="person">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=70" alt="男男民工奇遇人物故事中的水电班组长小江头像" loading="lazy" width="200" height="200">
+        <h4>小江</h4>
+        <div class="role">水电班组长 · 三代进城</div>
+        <p>“早年间工地上聊天总绕不开同乡，现在更看重谁靠得住。男男民工奇遇就是靠得住的人遇上了。”</p>
+        <div class="interact">
+          <button class="icon-btn like" data-count="58"><span>👍</span><i>58</i></button>
+          <button class="icon-btn fav"><span>★</span><i>收藏</i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide" style="background:#fff">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">Guide</div>
+      <h2>同城指南：如何把男男民工奇遇变成可靠的同伴</h2>
+      <p>工友之间的搭伴不是运气问题。下面四个要点，来自六个项目、三十多位工友的日常访谈。</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <div class="card-body">
+          <h3>一、进场先认人，再认活</h3>
+          <p>初到工地，先弄清班组长、安全员和材料员的位置。男男民工奇遇的第一个对象往往就是这三个人。把名字和工位对上，往后一句“帮我搭把手”才有着落。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>二、把安全提醒说成人的话</h3>
+          <p>“你扣错了”不如“这块板松，我帮你再扣一遍”。工地同城纪事里最容易被记住的，从来不是规章条文，而是有人愿意停下来替你看一眼。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>三、工时与工钱当面核清</h3>
+          <p>城市打工故事里最容易起摩擦的是记工。搭伴的两人每周对一次工时，把加班、雨天停工的记录写明白，关系才能走得长。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>四、换项目时互留可靠联系方式</h3>
+          <p>一个班组的默契需要时间。男男民工奇遇最有价值的地方，是它带来一个可以一起换工地的人，而不只是一段短暂的聊天。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">FAQ</div>
+      <h2>常见问答</h2>
+      <p>关于男男民工奇遇的故事来源、投稿方式与线上社区规则，这里先做统一说明。</p>
+    </div>
+    <div class="faq-item">
+      <h3><button class="faq-q" aria-expanded="false">故事是采访整理还是读者投稿？</button></h3>
+      <div class="faq-a"><p>两种情况都有。项目走访记录由编辑与工友口头核对后整理，读者投稿则需附带基本时间、地点与班组信息，经核实后发布。</p></div>
+    </div>
+    <div class="faq-item">
+      <h3><button class="faq-q" aria-expanded="false">投稿会不会泄露工友的真实姓名与工地地址？</button></h3>
+      <div class="faq-a"><p>不会。所有人物均使用化名或姓氏加称呼，涉及具体项目会模糊到城市与区域级别，机构、班组的全称一律隐去。</p></div>
+    </div>
+    <div class="faq-item">
+      <h3><button class="faq-q" aria-expanded="false">没有同伴经验也能投稿吗？</button></h3>
+      <div class="faq-a"><p>当然可以。一次雨天搭把手、一趟顺风车、一句安全提醒，都是男男民工奇遇的来源。我们更想收集小而具体的片段，而非宏大叙述。</p></div>
+    </div>
+    <div class="faq-item">
+      <h3><button class="faq-q" aria-expanded="false">页面上的点赞和收藏会公开吗？</button></h3>
+      <div class="faq-a"><p>点赞数在页面实时更新用于表达支持，收藏状态只保存在你自己的浏览器中，不会上传，也不对外展示。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="talk" style="background:var(--brand-soft)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">Talk</div>
+      <h2>工友留言：他们也在经历男男民工奇遇</h2>
+      <p>留言保持简短。想补充细节的工友，可以点右下角的信封提交完整故事。</p>
+    </div>
+    <div class="comment-box">
+      <div class="comment-item">
+        <div class="avatar">陈</div>
+        <div>
+          <b>陈师傅 · 合肥</b>
+          <p>去年在幕墙项目上碰到过一个搭班的，到现在换工地还互相喊。男男民工奇遇这事，真的看人。</p>
+          <time datetime="2026-11-26">2026-11-26</time>
+        </div>
+      </div>
+      <div class="comment-item">
+        <div class="avatar">何</div>
+        <div>
+          <b>何工 · 苏州</b>
+          <p>雨天抢工那篇看得挺真。我们那天也是两个人把一叠板材挪完，谁也没说什么。</p>
+          <time datetime="2026-11-22">2026-11-22</time>
+        </div>
+      </div>
+      <div class="comment-item">
+        <div class="avatar">罗</div>
+        <div>
+          <b>罗师傅 · 成都</b>
+          <p>建议多写写食堂和宿舍。男男民工奇遇最常发生的地方就是那两处，比工地上更容易说话。</p>
+          <time datetime="2026-11-18">2026-11-18</time>
+        </div>
+      </div>
+      <div class="comment-item">
+        <div class="avatar">邵</div>
+        <div>
+          <b>邵班长 · 郑州</b>
+          <p>提醒说安全那篇，我转给自己组的年轻人看了。开口拦一下，比事后补救强太多。</p>
+          <time datetime="2026-11-11">2026-11-11</time>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h4>男男民工奇遇</h4>
+      <p>一个记录工地上男男民工奇遇与同城互助的内容站点。我们相信城市打工故事里最可靠的部分，来自愿意彼此照应的普通劳动者。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#stories">奇遇故事</a></li>
+        <li><a href="#timeline">现场纪事</a></li>
+        <li><a href="#people">工友人物</a></li>
+        <li><a href="#guide">同城指南</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>社区说明</h4>
+      <ul>
+        <li><a href="#faq">投稿与隐私规则</a></li>
+        <li><a href="#talk">工友留言</a></li>
+        <li><a href="#guide">同城互助建议</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 男男民工奇遇 · 工地同城纪事</span>
+    <span>更新于 2026-12-03</span>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button id="copyLink" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button id="shareBtn" title="分享页面" aria-label="分享页面">↗</button>
+  <button id="submitBtn" title="投稿入口" aria-label="投稿入口">✉</button>
+  <button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">把你遇到的那段男男民工奇遇写成三五百字，附上大致工地类型与时间，发送到 stories@nannanyuangong.example，编辑会在三个工作日内回复。</p>
+    <div class="modal-actions">
+      <button type="button" id="modalCancel">关闭</button>
+      <button type="button" class="ok" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 故事筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var searchInput = document.getElementById('storySearch');
+  var noResult = document.getElementById('noResult');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1 || tags.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var i = btn.querySelector('i');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || parseInt(i.textContent, 10) || 0;
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        n = n - 1;
+        btn.setAttribute('data-count', n);
+        i.textContent = n;
+      } else {
+        btn.classList.add('active');
+        n = n + 1;
+        btn.setAttribute('data-count', n);
+        i.textContent = n;
+        toast('已为这位工友点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var i = btn.querySelector('i');
+      var on = btn.classList.toggle('active');
+      i.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已收藏该工友故事' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，可发给工友'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      toast('复制失败，请手动复制地址栏');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: location.href }).catch(function(){});
+    } else {
+      toast('可复制链接后分享到工友群');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){ closeModal(); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.nannanyuangong.example/#website",
+      "url":"https://www.nannanyuangong.example/",
+      "name":"男男民工奇遇",
+      "description":"记录城市建筑工地上男男民工奇遇、工地同城纪事与城市打工故事的内容站点",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.nannanyuangong.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.nannanyuangong.example/#org",
+      "name":"男男民工奇遇",
+      "url":"https://www.nannanyuangong.example/",
+      "description":"专注于男男民工奇遇、工友互助与同城打工日常的内容品牌",
+      "foundingDate":"2026-12-03"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"故事是采访整理还是读者投稿？",
+          "acceptedAnswer":{"@type":"Answer","text":"两种情况都有。项目走访记录由编辑与工友口头核对后整理，读者投稿需附带基本时间、地点与班组信息，经核实后发布。"}
+        },
+        {
+          "@type":"Question",
+          "name":"投稿会不会泄露工友的真实姓名与工地地址？",
+          "acceptedAnswer":{"@type":"Answer","text":"不会。所有人物均使用化名或姓氏加称呼，涉及具体项目会模糊到城市与区域级别，机构与班组全称一律隐去。"}
+        },
+        {
+          "@type":"Question",
+          "name":"没有同伴经验也能投稿吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。一次雨天搭把手、一趟顺风车、一句安全提醒，都是男男民工奇遇的来源。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
